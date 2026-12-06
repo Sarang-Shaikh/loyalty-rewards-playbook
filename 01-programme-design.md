@@ -16,7 +16,7 @@
 
 ## 2. Selection by frequency and margin
 
-| | Low margin | High margin |
+| Frequency | Low margin | High margin |
 |---|---|---|
 | **High frequency** | Stamp card or low-rate points. Reward with product, not discount | Points plus tiers |
 | **Low frequency** | Coalition, or no programme at all | Tiers, service benefits, paid membership |
