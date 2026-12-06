@@ -1,5 +1,6 @@
 # :gift: Loyalty and Rewards Playbook
 
+[![Docs check](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/docs-check.yml)
 ![Chapters](https://img.shields.io/badge/chapters-6-0F766E?style=flat-square)
 ![Rules](https://img.shields.io/badge/business%20rules-44-2563EB?style=flat-square)
 ![Worked examples](https://img.shields.io/badge/worked%20examples-every%20chapter-475569?style=flat-square)
