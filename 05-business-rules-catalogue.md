@@ -1,6 +1,6 @@
 # 5. Business Rules Catalogue
 
-> 40 rules a loyalty platform has to answer. Use it as a requirements checklist: for each rule, write your decision. Values shown are a worked example.
+> 44 rules a loyalty platform has to answer. Use it as a requirements checklist: for each rule, write your decision. Values shown are a worked example.
 
 ## Earn
 
