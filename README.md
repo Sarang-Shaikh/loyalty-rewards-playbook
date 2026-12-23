@@ -58,7 +58,7 @@ A working guide for anyone building a loyalty or rewards product: a cafe owner p
 | :chart_with_upwards_trend: [Liability model](models/README.md) | See what moves the liability | 12-month CSV and a Python script to rerun it with your inputs. 9 tests |
 | :snake: [Reference points ledger](code/README.md) | Test your ledger rules | Python implementation of chapter 4. 9 tests, no dependencies |
 | :package: [loyalty-economics](packages/loyalty-economics/README.md) | Use the formulas in your own code | JavaScript package on GitHub Packages. 6 functions, 7 tests, no dependencies |
-| :book: [Glossary](glossary.md) | Look up a term | 36 terms in plain language, each linked to its chapter |
+| :book: [Glossary](glossary.md) | Look up a term | 42 terms in plain language, each linked to its chapter |
 | :memo: [Breakage is not profit](articles/breakage-is-not-profit.md) | Argue for redemption with finance | Article |
 
 ## Pick your route
