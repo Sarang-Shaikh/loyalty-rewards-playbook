@@ -109,9 +109,11 @@ Python 3.9 or later. No packages to install.
 | You want to | Do this |
 |---|---|
 | Use a template | Copy the file into your own workspace and replace the example column |
-| Ask a question or report an error | Open an [issue](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/issues) |
+| Ask a question | Post in [Discussions, Q&A](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/discussions/categories/q-a) |
+| Report an error | Open an [issue](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/issues) |
 | Suggest a chapter, rule or term | Open an issue first, then see [CONTRIBUTING.md](CONTRIBUTING.md) |
-| Share how you used it | Open an issue titled with your industry. Real cases make the guide better |
+| Share how you used it | Post in [Discussions, Show and tell](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/discussions/categories/show-and-tell). Real cases make the guide better |
+| Suggest what comes next | Vote in [Discussions, Ideas](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/discussions/categories/ideas) |
 | Take on a challenge | Pick an open issue whose title starts with Challenge. Each one has a clear finish line |
 
 ## Scope and limits
