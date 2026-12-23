@@ -42,7 +42,7 @@ The fix is to design the redemption before the earning rules.
 | Do members know their balance? | A balance nobody sees is not a reason to return |
 | What happens before expiry? | A reminder is the most useful message a programme sends |
 
-In my own loyalty work the entry point that proved itself was the expiry alert, a message that says you have value and it is about to lapse. Earning more points came second.
+The expiry alert is where I would start: a message that says you have value and it is about to lapse. Earning more points comes second.
 
 ## What to measure instead
 
