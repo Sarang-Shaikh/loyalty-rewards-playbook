@@ -18,6 +18,15 @@ How to design and build a loyalty and rewards platform, from choosing the mechan
 | 5 | :scroll: [Business rules catalogue](05-business-rules-catalogue.md) | What decisions must be written down? | 44 rules across earn, burn, expiry, tiers, returns and membership, plus 8 edge cases |
 | 6 | :bar_chart: [Metrics, fraud and compliance](06-metrics-fraud-and-compliance.md) | Is it working, is it being abused, is it lawful? | 10 metrics, 4 incrementality methods, 8 fraud patterns, 9 compliance questions |
 
+## Code and articles
+
+| Item | What it is |
+|---|---|
+| :snake: [Reference points ledger](code/README.md) | A tested Python implementation of chapter 4: append-only entries, lots, burn order, reversals, expiry. 9 unit tests, no dependencies |
+| :memo: [Breakage is not profit](articles/breakage-is-not-profit.md) | Why counting on unredeemed points is a forecast that the programme will fail |
+
+[![Tests](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/tests.yml/badge.svg)](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/tests.yml)
+
 ## Read in this order
 
 | If you are | Start with | Then |
