@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'code/**'
+      - 'models/**'
       - '.github/workflows/tests.yml'
   pull_request:
   workflow_dispatch:
@@ -15,13 +16,14 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: code
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run unit tests
+      - name: Ledger tests
+        working-directory: code
+        run: python -m unittest -v
+      - name: Liability model tests
+        working-directory: models
         run: python -m unittest -v
