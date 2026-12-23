@@ -1,6 +1,6 @@
 # 5. Business Rules Catalogue
 
-> 44 rules a loyalty platform has to answer. Use it as a requirements checklist: for each rule, write your decision. Values shown are a worked example.
+> 52 rules a loyalty platform has to answer. Use it as a requirements checklist: for each rule, write your decision. Values shown are a worked example.
 
 ## Earn
 
@@ -75,6 +75,21 @@
 | M-06 | Transfer of points | Not allowed outside a household |
 | M-07 | Consent | Marketing consent separate from programme terms |
 | M-08 | Deletion request | Profile erased, ledger kept in anonymised form for accounting |
+
+## Coalition and settlement
+
+Only for multi-partner programmes. See [chapter 7](07-coalition-and-settlement.md).
+
+| ID | Rule | Example decision |
+|---|---|---|
+| C-01 | Issue price | 0.012 per point, paid by the issuing partner |
+| C-02 | Redemption reimbursement | 0.010 per point, paid to the redeeming partner |
+| C-03 | Settlement cycle | Monthly and net. Statement by day 3, payment by day 15 |
+| C-04 | Record of truth | The operator ledger. Differences under 0.5% of a partner's monthly points are accepted |
+| C-05 | Dispute window | 7 days from the statement. Undisputed amounts are paid on time |
+| C-06 | Breakage | Value of expired points stays in the operator reserve, reviewed yearly |
+| C-07 | Category exclusivity | 1 partner per category per region |
+| C-08 | Partner exit | 90 days notice. Members keep their points and redeem at remaining partners |
 
 ## Edge cases to test
 
