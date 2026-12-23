@@ -99,3 +99,30 @@ Programme reward cost as a share of member sales.
 | How do you know it is incremental? | Control group that is not enrolled or not messaged |
 | What happens to points if we close the programme? | Terms and conditions, notice period |
 | Who can issue points manually? | Role limits and an approval log |
+
+## 9. The liability model as a CSV
+
+Section 5 gives the liability at one point in time. [models/points-liability.csv](models/points-liability.csv) projects it over 12 months so you can change an input and watch it move. Figures are illustrative and use the same example as this chapter.
+
+| Column | Meaning |
+|---|---|
+| month | Period number, 1 to 12 |
+| members | Active members earning in the month |
+| member_sales | Members x monthly spend |
+| earn_rate | Points issued per 1.00 spent |
+| points_issued | Member sales x earn rate |
+| points_redeemed | Share of the opening balance redeemed in the month |
+| points_expired | Share of the opening balance that expired in the month |
+| points_outstanding | Opening balance + issued - redeemed - expired |
+| cost_per_point | What a redeemed point costs the business |
+| expected_redemption_rate | 1 minus expected breakage |
+| reward_cost | Points redeemed x cost per point |
+| liability | Points outstanding x cost per point x expected redemption rate |
+
+| Month | Points outstanding | Liability |
+|---|---|---|
+| 1 | 500,000 | 4,000 |
+| 6 | 1,933,315 | 15,467 |
+| 12 | 2,521,056 | 20,168 |
+
+Month 12 lands close to the 2,500,000 points and 20,000 liability used in section 5. To test your own numbers, run the script described in the [model guide](models/README.md).
