@@ -3,7 +3,7 @@
 [![Docs check](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/docs-check.yml)
 [![Tests](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/tests.yml/badge.svg)](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/actions/workflows/tests.yml)
 ![Steps](https://img.shields.io/badge/build%20guide-10%20steps-0F766E?style=flat-square)
-![Chapters](https://img.shields.io/badge/chapters-7-0F766E?style=flat-square)
+![Chapters](https://img.shields.io/badge/chapters-10-0F766E?style=flat-square)
 ![Rules](https://img.shields.io/badge/business%20rules-52-2563EB?style=flat-square)
 ![Templates](https://img.shields.io/badge/templates-3-2563EB?style=flat-square)
 
@@ -43,6 +43,9 @@ A working guide for anyone building a loyalty or rewards product: a cafe owner p
 | 5 | :scroll: [Business rules catalogue](05-business-rules-catalogue.md) | What decisions must be written down? | 52 rules across earn, burn, expiry, tiers, returns, membership and coalition, plus 8 edge cases |
 | 6 | :bar_chart: [Metrics, fraud and compliance](06-metrics-fraud-and-compliance.md) | Is it working, is it being abused, is it lawful? | 10 metrics, 4 incrementality methods, 8 fraud patterns, 9 compliance questions |
 | 7 | :handshake: [Coalition partners and settlement](07-coalition-and-settlement.md) | How does money move between partners? | Partner pricing, a worked settlement, reconciliation checks, disputes, onboarding checklist |
+| 8 | :bank: [Merchant of record and money flows](08-merchant-of-record-and-money-flows.md) | Who is the seller, and who holds the money? | 14 concepts, 3 operating models, pay with points worked, points against stored value, 8 questions |
+| 9 | :mag: [Programmes to study](09-programmes-to-study.md) | How do the best-known programmes make money? | 5 teardowns with strategy, reported economics and lessons: Starbucks, Qantas, Tesco, Delta, Flybuys |
+| 10 | :books: [How to read loyalty case studies](10-how-to-read-loyalty-case-studies.md) | What should I read, and what should I believe? | Source ranking, 10 questions, where numbers hide in an annual report, a worksheet, a reading list |
 
 ## Tools and templates
 
@@ -54,6 +57,7 @@ A working guide for anyone building a loyalty or rewards product: a cafe owner p
 | :white_check_mark: [Launch checklist](templates/launch-checklist.md) | Check readiness | 40 checks across 7 areas, with sign-off |
 | :chart_with_upwards_trend: [Liability model](models/README.md) | See what moves the liability | 12-month CSV and a Python script to rerun it with your inputs. 9 tests |
 | :snake: [Reference points ledger](code/README.md) | Test your ledger rules | Python implementation of chapter 4. 9 tests, no dependencies |
+| :package: [loyalty-economics](packages/loyalty-economics/README.md) | Use the formulas in your own code | JavaScript package on GitHub Packages. 6 functions, 7 tests, no dependencies |
 | :book: [Glossary](glossary.md) | Look up a term | 36 terms in plain language, each linked to its chapter |
 | :memo: [Breakage is not profit](articles/breakage-is-not-profit.md) | Argue for redemption with finance | Article |
 
@@ -67,6 +71,8 @@ A working guide for anyone building a loyalty or rewards product: a cafe owner p
 | Building or selecting a platform | Chapter 3 | Chapter 4 and the reference ledger |
 | Running a live programme | Chapter 6 | Chapter 2 |
 | Setting up a multi-partner programme | Chapter 7 | Chapter 5, rules C-01 to C-08 |
+| Adding payments, a wallet or a rewards store | Chapter 8 | Chapter 6 |
+| Studying how other programmes work | Chapter 9 | Chapter 10 |
 
 ## 8 principles
 
@@ -106,6 +112,7 @@ Python 3.9 or later. No packages to install.
 | Ask a question or report an error | Open an [issue](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook/issues) |
 | Suggest a chapter, rule or term | Open an issue first, then see [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Share how you used it | Open an issue titled with your industry. Real cases make the guide better |
+| Take on a challenge | Pick an open issue whose title starts with Challenge. Each one has a clear finish line |
 
 ## Scope and limits
 
