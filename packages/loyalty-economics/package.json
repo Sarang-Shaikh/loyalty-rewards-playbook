@@ -1,0 +1,20 @@
+{
+  "name": "@sarang-shaikh/loyalty-economics",
+  "version": "1.0.0",
+  "description": "Loyalty programme economics: reward rate, programme cost, break-even uplift, liability and coalition settlement",
+  "main": "index.js",
+  "files": ["index.js", "README.md"],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["loyalty", "rewards", "points", "liability", "breakage", "product-management"],
+  "author": "Sarang Shaikh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarang-Shaikh/loyalty-rewards-playbook.git",
+    "directory": "packages/loyalty-economics"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
