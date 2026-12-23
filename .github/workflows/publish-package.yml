@@ -1,0 +1,33 @@
+name: Publish loyalty-economics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/loyalty-economics/package.json'
+      - '.github/workflows/publish-package.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/loyalty-economics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://npm.pkg.github.com
+          scope: '@sarang-shaikh'
+      - name: Test
+        run: node test.js
+      - name: Publish to GitHub Packages
+        run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
